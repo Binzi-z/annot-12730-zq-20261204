@@ -1,0 +1,10 @@
+.env
+.env.*
+*token*.txt
+*key*.txt
+*.pem
+*.pfx
+__pycache__/
+*.pyc
+coverage/
+output/
