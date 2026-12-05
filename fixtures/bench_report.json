@@ -1,0 +1,60 @@
+{
+  "events": 100000,
+  "components": 24,
+  "threads": 192,
+  "max_component_size": 10,
+  "generation_seconds": 0.592,
+  "baseline_query_seconds": 0.9,
+  "total_seconds": 2.353,
+  "modification": {
+    "component": 15,
+    "event": {
+      "seq": 100001,
+      "op": "base",
+      "thread": "T15_0",
+      "priority": 43
+    },
+    "affected_target": "T15_0",
+    "affected_witness_changed": true
+  },
+  "cache_repeats_after_rollback": {
+    "queries": 24,
+    "all_cache_hits": true,
+    "all_replay_equal": true
+  },
+  "new_watermark_queries": {
+    "affected_component": {
+      "target": "T15_0",
+      "signature": "8d9fa785b787a15c",
+      "baseline_signature": "e7d4ee5cca3f0bde",
+      "unchanged": false,
+      "visited_threads": 1,
+      "visited_edges": 0,
+      "in_modified_component": true
+    },
+    "unaffected_components": {
+      "count": 23,
+      "all_witnesses_unchanged": true,
+      "max_visited_threads": 2,
+      "max_visited_edges": 1
+    },
+    "locality_within_component_bounds": true
+  },
+  "reference_crosscheck": {
+    "sampled_watermarks": [
+      0,
+      59223,
+      59295,
+      61034,
+      66564,
+      73371,
+      76990,
+      100000,
+      100001
+    ],
+    "queries": 216,
+    "mismatches": [],
+    "status": "OK"
+  },
+  "status": "OK"
+}

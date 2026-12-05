@@ -1,0 +1,197 @@
+{
+  "file": "fixtures/smoke.json",
+  "queries": [
+    {
+      "seq": 0,
+      "target": "A",
+      "effective_priority": 9,
+      "source": "P",
+      "source_base": 9,
+      "chain": [
+        "P",
+        "A"
+      ],
+      "edges": [
+        {
+          "from": "P",
+          "to": "A",
+          "lock": "L1",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 5,
+      "visited_edges": 5
+    },
+    {
+      "seq": 0,
+      "target": "B",
+      "effective_priority": 9,
+      "source": "P",
+      "source_base": 9,
+      "chain": [
+        "P",
+        "A",
+        "B"
+      ],
+      "edges": [
+        {
+          "from": "P",
+          "to": "A",
+          "lock": "L1",
+          "last_effective_seq": 0
+        },
+        {
+          "from": "A",
+          "to": "B",
+          "lock": "L2",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 5,
+      "visited_edges": 5
+    },
+    {
+      "seq": 1,
+      "target": "A",
+      "effective_priority": 9,
+      "source": "Q",
+      "source_base": 9,
+      "chain": [
+        "Q",
+        "A"
+      ],
+      "edges": [
+        {
+          "from": "Q",
+          "to": "A",
+          "lock": "L1",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 4,
+      "visited_edges": 4
+    },
+    {
+      "seq": 1,
+      "target": "B",
+      "effective_priority": 9,
+      "source": "Q",
+      "source_base": 9,
+      "chain": [
+        "Q",
+        "A",
+        "B"
+      ],
+      "edges": [
+        {
+          "from": "Q",
+          "to": "A",
+          "lock": "L1",
+          "last_effective_seq": 0
+        },
+        {
+          "from": "A",
+          "to": "B",
+          "lock": "L2",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 4,
+      "visited_edges": 4
+    },
+    {
+      "seq": 2,
+      "target": "A",
+      "effective_priority": 2,
+      "source": "A",
+      "source_base": 2,
+      "chain": [
+        "A"
+      ],
+      "edges": [],
+      "visited_threads": 2,
+      "visited_edges": 2
+    },
+    {
+      "seq": 2,
+      "target": "B",
+      "effective_priority": 2,
+      "source": "A",
+      "source_base": 2,
+      "chain": [
+        "A",
+        "B"
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "lock": "L2",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 2,
+      "visited_edges": 2
+    },
+    {
+      "seq": 3,
+      "target": "A",
+      "effective_priority": 6,
+      "source": "B",
+      "source_base": 6,
+      "chain": [
+        "B",
+        "A"
+      ],
+      "edges": [
+        {
+          "from": "B",
+          "to": "A",
+          "lock": "L3",
+          "last_effective_seq": 0
+        }
+      ],
+      "visited_threads": 2,
+      "visited_edges": 2
+    },
+    {
+      "seq": 3,
+      "target": "B",
+      "effective_priority": 6,
+      "source": "B",
+      "source_base": 6,
+      "chain": [
+        "B"
+      ],
+      "edges": [],
+      "visited_threads": 2,
+      "visited_edges": 2
+    },
+    {
+      "seq": 4,
+      "target": "A",
+      "effective_priority": 2,
+      "source": "A",
+      "source_base": 2,
+      "chain": [
+        "A"
+      ],
+      "edges": [],
+      "visited_threads": 1,
+      "visited_edges": 0
+    },
+    {
+      "seq": 4,
+      "target": "B",
+      "effective_priority": 6,
+      "source": "B",
+      "source_base": 6,
+      "chain": [
+        "B"
+      ],
+      "edges": [],
+      "visited_threads": 2,
+      "visited_edges": 1
+    }
+  ]
+}
